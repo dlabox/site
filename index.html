@@ -1,126 +1,44 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DLABOX — bientôt</title>
-  <meta name="description" content="DLABOX — l'application arrive bientôt.">
-  <link rel="icon" type="image/png" href="logo-dlabox.png">
-  <link rel="apple-touch-icon" href="logo-dlabox.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Inter:wght@500;600&display=swap" rel="stylesheet">
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html, body { height: 100%; }
-
-    body {
-      min-height: 100vh;
-      min-height: 100dvh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      position: relative;
-      background: linear-gradient(180deg, #1F6FD0 0%, #3D8BE0 50%, #8EC3F2 100%);
-      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      color: #fff;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    /* Nuages diffus : toujours derrière le contenu */
-    .clouds {
-      position: fixed;
-      inset: 0;
-      z-index: 0;
-      pointer-events: none;
-      overflow: hidden;
-    }
-    .cloud {
-      position: absolute;
-      background: #fff;
-      border-radius: 50%;
-    }
-    .c1 { width: 42vw; height: 16vw; min-width: 220px; min-height: 90px; top: -4%;  left: -8%;  opacity: .55; filter: blur(40px); }
-    .c2 { width: 36vw; height: 14vw; min-width: 200px; min-height: 80px; top: 4%;   right: -10%; opacity: .55; filter: blur(36px); }
-    .c3 { width: 30vw; height: 12vw; min-width: 170px; min-height: 70px; top: 40%;  left: -14%; opacity: .55; filter: blur(32px); }
-    .c4 { width: 28vw; height: 11vw; min-width: 160px; min-height: 64px; top: 46%;  right: -13%; opacity: .55; filter: blur(28px); }
-    .c5 { width: 75vw; height: 30vw; min-width: 420px; min-height: 170px; bottom: -14%; left: -18%; opacity: .8; filter: blur(60px); }
-    .c6 { width: 70vw; height: 28vw; min-width: 400px; min-height: 160px; bottom: -16%; right: -20%; opacity: .8; filter: blur(56px); }
-
-    main {
-      position: relative;
-      z-index: 1;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      padding: 24px;
-      gap: 22px;
-    }
-
-    .logo {
-      width: 168px;
-      height: 168px;
-      border-radius: 40px;
-      box-shadow: 0 18px 40px rgba(16, 60, 130, .28), 0 4px 12px rgba(16, 60, 130, .18);
-      display: block;
-    }
-
-    h1 {
-      font-family: "Bricolage Grotesque", "Inter", system-ui, sans-serif;
-      font-weight: 800;
-      font-size: clamp(3.5rem, 15vw, 8.5rem);
-      line-height: .95;
-      letter-spacing: -.02em;
-      color: #fff;
-      text-shadow: 0 4px 18px rgba(16, 60, 130, .25);
-    }
-
-    .pill {
-      display: inline-block;
-      font-weight: 600;
-      font-size: clamp(1rem, 4vw, 1.25rem);
-      color: #fff;
-      padding: 12px 26px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, .22);
-      border: 1px solid rgba(255, 255, 255, .45);
-      -webkit-backdrop-filter: blur(8px);
-      backdrop-filter: blur(8px);
-    }
-
-    footer {
-      position: absolute;
-      z-index: 1;
-      bottom: max(16px, env(safe-area-inset-bottom));
-      left: 0;
-      right: 0;
-      text-align: center;
-      font-weight: 500;
-      font-size: .8rem;
-      color: #134A8E;
-    }
-  </style>
+<meta charset="utf-8">
+<title>D'LABOX — bientôt</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="D'LABOX — l'application arrive bientôt.">
+<link rel="icon" type="image/png" href="logo-dlabox.png">
+<link rel="apple-touch-icon" href="logo-dlabox.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&amp;family=Inter:wght@500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
 </head>
 <body>
-  <div class="clouds" aria-hidden="true">
-    <span class="cloud c1"></span>
-    <span class="cloud c2"></span>
-    <span class="cloud c3"></span>
-    <span class="cloud c4"></span>
-    <span class="cloud c5"></span>
-    <span class="cloud c6"></span>
-  </div>
+<main style="position: relative; overflow: hidden; min-height: 100vh; box-sizing: border-box; background: #2F7FD8; color: #FFFFFF; font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 64px 24px; text-align: center">
 
-  <main>
-    <img class="logo" src="logo-dlabox.png" width="168" height="168" alt="Logo DLABOX">
-    <h1>DLABOX</h1>
-    <p class="pill">L'application arrive bientôt.</p>
-  </main>
+<!-- Soleil -->
+<div aria-hidden="true" style="position: absolute; top: -90px; right: -70px; width: 340px; height: 340px; border-radius: 999px; background: #FFC93C"></div>
 
-  <footer>© 2026 DLABOX</footer>
+<!-- Nuages diffus -->
+<div aria-hidden="true" style="position: absolute; top: 8%; left: -6%; width: 520px; height: 140px; border-radius: 999px; background: #FFFFFF; opacity: 0.55; filter: blur(38px)"></div>
+<div aria-hidden="true" style="position: absolute; top: 30%; right: -8%; width: 560px; height: 150px; border-radius: 999px; background: #FFFFFF; opacity: 0.55; filter: blur(44px)"></div>
+<div aria-hidden="true" style="position: absolute; top: 55%; left: 2%; width: 360px; height: 90px; border-radius: 999px; background: #FFFFFF; opacity: 0.55; filter: blur(30px)"></div>
+<div aria-hidden="true" style="position: absolute; bottom: -60px; left: -10%; width: 820px; height: 260px; border-radius: 999px; background: #FFFFFF; opacity: 0.8; filter: blur(60px)"></div>
+<div aria-hidden="true" style="position: absolute; bottom: -80px; right: -12%; width: 760px; height: 240px; border-radius: 999px; background: #FFFFFF; opacity: 0.8; filter: blur(60px)"></div>
+
+<!-- Nuages nets -->
+<div aria-hidden="true" style="position: absolute; top: 210px; right: 15%; width: 170px; height: 52px; border-radius: 999px; background: rgba(255,255,255,0.92)"></div>
+<div aria-hidden="true" style="position: absolute; top: 186px; right: calc(15% + 34px); width: 80px; height: 64px; border-radius: 999px; background: rgba(255,255,255,0.92)"></div>
+<div aria-hidden="true" style="position: absolute; top: 120px; left: 12%; width: 120px; height: 38px; border-radius: 999px; background: rgba(255,255,255,0.4)"></div>
+
+<div style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 32px">
+<img src="logo-dlabox.png" alt="Icône D'LABOX" width="168" height="168" style="width: 168px; height: 168px; border-radius: 40px; box-shadow: 0 24px 60px rgba(14,36,64,0.3)">
+<h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(56px, 10vw, 128px); line-height: 0.95; letter-spacing: -2px; text-shadow: 0 6px 30px rgba(14,36,64,0.18)">D'LABOX</h1>
+<span style="background: #0E2440; color: #FFC93C; font-weight: 600; font-size: clamp(18px, 2vw, 22px); padding: 16px 30px; border-radius: 999px">L'application arrive bientôt.</span>
+</div>
+
+<footer style="position: absolute; bottom: 24px; left: 0; right: 0; font-size: 13px; font-weight: 500; color: #1B4F8A">© 2026 DLABOX</footer>
+</main>
 </body>
 </html>
