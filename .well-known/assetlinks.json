@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.christophe.boxphotosync",
+      "sha256_cert_fingerprints": [
+        "45:5E:E2:B4:48:6F:C9:58:9E:AE:D1:22:5B:16:BB:B7:E6:A2:AC:1A:B7:A1:8E:6D:45:A2:AF:92:63:4E:E6:F0"
+      ]
+    }
+  }
+]
